@@ -1,0 +1,9 @@
+Explain tradeoffs between fiscal and monetary policy as tools in a nations economic toolkit. Provide examples of past instances when each were utilized, the economic conditions that led to them being deployed, their intended effects, and an evaluation of their relative efficacy and consequences.
+Explain the classical economic theory and its policy implications.
+Explain the difference between fiscal and monetary policy tools used in economics.
+Explain how central banks determine currency exchange rates between countries.
+Explain how interest rates change with inflation levels in an economy.
+Explain the difference between microeconomics and macroeconomics with examples of how fiscal and monetary policies impact the economy at the micro and macro levels.
+Explain what factors influence the value and stability of a nations currency within its economy.
+Calculate the impact on compound interest rates for bank deposits given varying inflation rates from 3 to 10 over a 5 year period, assuming the nominal interest rate remains constant at 2.5.
+Describe how bitcoins work at a technical level.
